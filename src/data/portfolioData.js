@@ -7,7 +7,7 @@ export const PERSONAL_INFO = {
     'MCA student (CGPA 8.17) with hands-on MERN stack experience, including a deployed full-stack temple tourism app with REST APIs, JWT authentication and an admin dashboard, plus an IoT + GenAI safety monitoring system. Seeking a MERN Stack internship to build real-world, scalable web applications and grow as a full-stack developer.',
   location: 'Coimbatore, Tamil Nadu',
   email: 'durgaeswari975@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/durga-eswari-r',
+  linkedin: 'https://www.linkedin.com/in/durga-eswari-r-1b4635349',
   github: 'https://github.com/durgaeswari97',
   portfolioUrl: 'https://durga-eswari-portfolio.onrender.com',
   resumeUrl: '/assets/Durga_Eswari_R_Resume.pdf',
