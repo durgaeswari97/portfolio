@@ -1,49 +1,73 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-navy: #1B365D;
+  --color-accent: #2A7AB8;
+  --color-surface: #F0F4F8;
+  --color-ink: #1F2933;
+  --color-muted: #5B6673;
 }
 
 @layer base {
   html {
+    font-family: var(--font-sans);
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 4.5rem;
+    color: #1F2933;
+    background-color: #FFFFFF;
   }
 
   body {
     font-family: var(--font-sans);
+    line-height: 1.6;
     overflow-x: hidden;
   }
 
-  h1, h2, h3, .font-display {
-    font-family: var(--font-display);
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #2A7AB8;
+    outline-offset: 2px;
   }
 }
 
-@keyframes floatSlow {
-  0%, 100% {
-    transform: translateY(0px);
+/* Subtle scroll fade/slide animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
   }
-  50% {
-    transform: translateY(-6px);
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-.animate-float-slow {
-  animation: floatSlow 6s ease-in-out infinite;
+.reveal-ready {
+  opacity: 0;
+  transform: translateY(10px);
 }
 
-/* Subtle dot grid background */
-.bg-grid-pattern {
-  background-image: radial-gradient(rgba(16, 185, 129, 0.14) 1px, transparent 1px);
-  background-size: 28px 28px;
+.reveal-visible {
+  animation: fadeSlideUp 0.45s ease-out forwards;
 }
 
-.dark .bg-grid-pattern {
-  background-image: radial-gradient(rgba(52, 211, 153, 0.1) 1px, transparent 1px);
-  background-size: 28px 28px;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-ready {
+    opacity: 1;
+    transform: none;
+  }
 }

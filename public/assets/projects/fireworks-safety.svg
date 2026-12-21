@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Smart Fireworks Safety Monitoring project screenshot placeholder">
+  <rect width="800" height="450" fill="#F0F4F8" />
+  <rect x="32" y="28" width="736" height="394" rx="14" fill="#FFFFFF" stroke="#D5E0EB" stroke-width="2" />
+  <rect x="32" y="28" width="736" height="44" rx="14" fill="#1B365D" />
+  <rect x="32" y="58" width="736" height="14" fill="#1B365D" />
+  <circle cx="62" cy="50" r="6" fill="#5B86B8" />
+  <circle cx="84" cy="50" r="6" fill="#5B86B8" />
+  <circle cx="106" cy="50" r="6" fill="#5B86B8" />
+  <rect x="64" y="102" width="154" height="84" rx="10" fill="#F0F4F8" stroke="#DCE6F0" />
+  <rect x="236" y="102" width="154" height="84" rx="10" fill="#F0F4F8" stroke="#DCE6F0" />
+  <rect x="408" y="102" width="154" height="84" rx="10" fill="#F0F4F8" stroke="#DCE6F0" />
+  <rect x="580" y="102" width="156" height="84" rx="10" fill="#EBF4FA" stroke="#2A7AB8" stroke-opacity="0.35" />
+  <rect x="64" y="206" width="440" height="176" rx="10" fill="#F8FAFC" stroke="#DCE6F0" />
+  <path d="M96 336 L160 304 L224 316 L288 272 L352 292 L416 250 L472 268" fill="none" stroke="#2A7AB8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="524" y="206" width="212" height="176" rx="10" fill="#F0F4F8" stroke="#DCE6F0" />
+  <text x="284" y="236" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1B365D">
+    Fireworks Safety Dashboard — Screenshot Slot
+  </text>
+  <text x="284" y="256" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#5B6673">
+    /assets/projects/fireworks-safety.svg
+  </text>
+</svg>

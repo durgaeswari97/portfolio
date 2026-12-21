@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Divine Trails project screenshot placeholder">
+  <rect width="800" height="450" fill="#F0F4F8" />
+  <rect x="32" y="28" width="736" height="394" rx="14" fill="#FFFFFF" stroke="#D5E0EB" stroke-width="2" />
+  <rect x="32" y="28" width="736" height="44" rx="14" fill="#1B365D" />
+  <rect x="32" y="58" width="736" height="14" fill="#1B365D" />
+  <circle cx="62" cy="50" r="6" fill="#5B86B8" />
+  <circle cx="84" cy="50" r="6" fill="#5B86B8" />
+  <circle cx="106" cy="50" r="6" fill="#5B86B8" />
+  <rect x="64" y="102" width="220" height="280" rx="10" fill="#F0F4F8" stroke="#DCE6F0" />
+  <rect x="308" y="102" width="428" height="156" rx="10" fill="#F8FAFC" stroke="#DCE6F0" />
+  <rect x="308" y="276" width="204" height="106" rx="10" fill="#F0F4F8" stroke="#DCE6F0" />
+  <rect x="532" y="276" width="204" height="106" rx="10" fill="#F0F4F8" stroke="#DCE6F0" />
+  <rect x="344" y="148" width="180" height="14" rx="7" fill="#2A7AB8" opacity="0.25" />
+  <rect x="344" y="176" width="280" height="10" rx="5" fill="#1B365D" opacity="0.15" />
+  <rect x="344" y="198" width="220" height="10" rx="5" fill="#1B365D" opacity="0.12" />
+  <rect x="400" y="346" width="0" height="0" />
+  <text x="522" y="182" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1B365D">
+    Divine Trails — Screenshot Slot
+  </text>
+  <text x="522" y="206" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#5B6673">
+    /assets/projects/divine-trails.svg
+  </text>
+</svg>
